@@ -71,6 +71,8 @@ python png_to_svg.py logo_transparent.png
 ## 环境要求
 
 - Python 3.7+
-- Pillow
-- opencv-python
-- numpy
+
+**一键安装所有依赖：**
+```bash
+pip install -r requirements.txt
+```
